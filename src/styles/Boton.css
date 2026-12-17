@@ -1,0 +1,16 @@
+.boton {
+  width: 249px;
+  height: 50px; 
+  margin-top: 15px; 
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  border-radius: 10px;
+  border: 2px solid #2a7c37;
+  background-color: #9ee6a3;
+  color: #000000;
+  cursor: pointer;
+}

@@ -1,0 +1,13 @@
+.arbol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px; 
+  margin-top: 20px;
+}
+
+h1{
+  text-align: center;
+  font-size: 36px;
+  color: #2a7c37;
+}
