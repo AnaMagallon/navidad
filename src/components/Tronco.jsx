@@ -1,7 +1,10 @@
+//Importa los estilos del componente
 import '../styles/Tronco.css'
 
+//Componente que representa el tronco del árbol de Navidad
 function Tronco() {
-//5x3
+
+  //Renderiza los cuadrados que representan el tronco, 5 filas de 3 cuadrados
   return (
     <div className="contenedor-tronco">
       <div className="tronco"/> <div className="tronco"/> <div className="tronco"/>
@@ -13,4 +16,5 @@ function Tronco() {
   )
 }
 
+//Exporta el componente Tronco
 export default Tronco

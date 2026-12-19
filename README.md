@@ -1,16 +1,47 @@
-# React + Vite
+# Árbol de navidad
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación desarrollada con React que representa un árbol de navidad. Incluye un botón que permite encender y apagar las luces del árbol.
 
-Currently, two official plugins are available:
+## Herramientas empleadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React: creación y organización de los componentes  
+- JavaScript: programación de la lógica y la interacción de los componentes
+- CSS: diseño visual de los componentes  
+- Visual Studio Code: entorno de desarrollo empleado para escribir el código  
+- Navegador web: visualización del funcionamiento de la aplicación
 
-## React Compiler
+## Componentes creados
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Copa: representa la copa del árbol de navidad. Recibe la propiedad encendido, con el valor por defecto false, para simular las luces.  
+- Tronco: representa el tronco del árbol.
+- Maceta: representa la maceta.
+- Boton: recibe la función encender para cambiar el estado de las luces.
 
-## Expanding the ESLint configuration
+## Funcionamiento
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+El componente principal App emplea useState para controlar el estado de las luces. Al pulsar el botón, cambia el estado y las luces se encienden o se apagan.
+
+## Estilos
+
+Cada componente tiene su propio archivo CSS.
+
+## Instalación y ejecución
+
+Para clonar y ejecutar este proyecto en tu equipo local, sigue estos pasos:
+
+1. **Clona el repositorio:**
+   ```bash
+   git clone https://github.com/AnaMagallon/navidad
+   ```
+2. **Accede a la carpeta del proyecto:**
+   ```bash
+   cd navidad
+   ```
+3. **Instala las dependencias:**
+   ```bash
+   npm install
+   ```
+4. **Arranca el servidor de desarrollo:**
+   ```bash
+   npm run dev
+   ```

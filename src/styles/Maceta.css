@@ -1,3 +1,6 @@
+/*Estilos del componente Maceta
+Incluye los tamaños, colores y bordes de los cuadrados que representan la maceta, además de la disposición de los cuadrados en una cuadrícula de 5 columnas
+*/
 .contenedor-maceta {
   display: grid;
   grid-template-columns: repeat(5, 45px); 

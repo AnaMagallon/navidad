@@ -1,3 +1,4 @@
+/* Estilos generales de la aplicación, distribución de los componentes y formato del título */
 .arbol {
   display: flex;
   flex-direction: column;

@@ -1,7 +1,11 @@
+//Importa los estilos del componente
 import '../styles/Copa.css'
 
+//Componente que representa la copa del árbol de Navidad
+//Recibe como prop el estado encendido que indica si las luces del árbol están encendidas o apagadas
 function Copa({encendido}) {
 
+    //Renderiza la copa del árbol de Navidad con luces encendidas o apagadas según el estado recibido como prop
     if(encendido) {
         return (
             <div>
@@ -127,4 +131,5 @@ function Copa({encendido}) {
   
 }
 
+//Exporta el componente Copa
 export default Copa

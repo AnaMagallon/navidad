@@ -1,3 +1,6 @@
+/*Estilos del componente Copa
+Incluye los tamaños, colores y bordes de los cuadrados que representan la copa y las luces
+*/
 .contenedor-copa {
   display: flex;
   flex-direction: column;

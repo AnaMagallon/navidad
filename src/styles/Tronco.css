@@ -1,3 +1,6 @@
+/*Estilos del componente Tronco
+Incluye los tamaños, colores y bordes de los cuadrados que representan el tronco, además de la disposición de los cuadrados en una cuadrícula de 3 columnas
+*/
 .contenedor-tronco {
   display: grid;
   grid-template-columns: repeat(3, 45px); 
